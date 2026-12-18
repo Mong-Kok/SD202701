@@ -1,0 +1,7 @@
+numpy
+matplotlib
+jupyterlab
+# 以下は任意（無くても動きます）
+# faster-whisper   # 9 節の音声認識
+# requests         # 13 節: いまの空を adsb.lol から取る
+# sounddevice      # 13 節: マイク入力
